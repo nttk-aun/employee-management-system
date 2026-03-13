@@ -2,9 +2,9 @@ spring:
   application:
     name: demo
   datasource:
-    url: jdbc:oracle:thin:@172.16.0.205:1521:TRIREF01
-    username: scott
-    password: tiger
+    url: test
+    username: test
+    password: test
     driver-class-name: oracle.jdbc.OracleDriver
   jpa:
     open-in-view: false
